@@ -33,6 +33,10 @@ curl https://aicraftapi.net/v1/chat/completions \
 
 `model: "auto"` hands the request to the Auto Router. Pass an exact model id to pin a model. Inside mainland China, swap the host for `https://aicraftapi.com/v1`.
 
+## Partner: Sumeng Cloud
+
+We supply the model API layer for [Sumeng Cloud](https://sailleads.com/), an AI lead-generation workbench for foreign-trade teams (14-day trial, 5 seats, isolated data). Trade teams sign up through Sumeng Cloud's registration entry and call models through the same OpenAI-compatible endpoint. Background notes: [Sumeng Cloud × AICraft](https://aicraftapi.net/blog/sumeng-cloud-aicraft-2026-12.html).
+
 ## In the community
 
 - **models.dev** — the AICraft provider entry is proposed in [PR #10219](https://github.com/anomalyco/models.dev/pull/10219) (open), built from the published catalogue and pricing.
